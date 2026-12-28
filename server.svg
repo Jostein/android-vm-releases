@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 530" fill="none">
+  <defs>
+    <linearGradient id="metal"><stop stop-color="#50646b"/><stop offset=".46" stop-color="#14222b"/><stop offset=".53" stop-color="#677e80"/><stop offset="1" stop-color="#24343c"/></linearGradient>
+    <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#283d43"/><stop offset="1" stop-color="#081419"/></linearGradient>
+    <linearGradient id="pcb" x2="1" y2=".3"><stop stop-color="#38c596"/><stop offset="1" stop-color="#a4ffce"/></linearGradient>
+    <pattern id="vents" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2" fill="#0a151c"/></pattern>
+    <rect id="plate" width="336" height="213" rx="30"/>
+    <path id="trace" d="M0 0h46l22 22h45m-113-12h42l22 22h49M0 20h38l22 22h53"/>
+    <g id="pins" stroke="#ffb76c" stroke-width="5"><path d="M0 0h13m-13 10h13m-13 10h13m-13 10h13m-13 10h13m-13 10h13m-13 10h13"/></g>
+  </defs>
+  <g stroke="#72a596" stroke-dasharray="4 6"><path d="M46 195v175M236 285v220M514 125v191M322 22v186"/></g>
+  <g transform="matrix(.866 -.5 .866 .5 42 355)">
+    <use href="#plate" y="22" x="-22" fill="#06151a" opacity=".13"/>
+    <use href="#plate" y="15" x="-15" fill="#111e25" stroke="#788887"/>
+    <use href="#plate" y="8" x="-8" stroke="url(#metal)" stroke-width="15" fill="#26373e"/>
+    <use href="#plate" fill="url(#glass)" stroke="#9ab2b5" stroke-width="2"/>
+    <rect x="15" y="15" width="306" height="183" rx="20" fill="url(#vents)"/>
+    <rect x="52" y="34" width="233" height="145" rx="14" fill="#273741" stroke="#556d76"/>
+    <path d="M-9 80v50" stroke="#06151a" stroke-width="9" stroke-linecap="round"/>
+    <path d="M-9 85v40" stroke="#8ba1a3" stroke-width="2"/>
+    <path d="M49 221h31" stroke="#82ffd3" stroke-width="5" stroke-linecap="round"/>
+    <path d="M245 221h52" stroke="#0e171e" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g transform="matrix(.866 -.5 .866 .5 42 272)">
+    <use href="#plate" x="-6" y="6" fill="#155f54" stroke="#69d6ab" stroke-width="2"/>
+    <use href="#plate" fill="url(#pcb)" stroke="#ceffe8" stroke-width="2"/>
+    <g stroke="#16856b" stroke-width="2">
+      <use href="#trace" x="10" y="63"/><use href="#trace" transform="translate(326 150) rotate(180)"/>
+      <path d="M12 124h47l21-21h48m-116 32h51l21-21h44m-116 32h55l21-21h40M210 80h60l26-26h30M210 92h64l26-26h26M144 0v213m12-213v213m12-213v213m12-213v213m12-213v213"/>
+    </g>
+    <g fill="#123b39"><circle cx="25" cy="25" r="6"/><circle cx="311" cy="25" r="6"/><circle cx="25" cy="188" r="6"/><circle cx="311" cy="188" r="6"/>
+      <rect x="46" y="14" width="64" height="30" rx="5"/><rect x="226" y="169" width="64" height="30" rx="5"/>
+    </g>
+    <use href="#pins" x="100" y="75"/><use href="#pins" x="223" y="75"/>
+    <rect x="113" y="51" width="110" height="110" rx="10" fill="#0b3634"/>
+    <rect x="121" y="43" width="110" height="110" rx="10" fill="#192f35" stroke="#9badac" stroke-width="2"/>
+    <text x="176" y="108" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="29" fill="#afffde">AVF</text>
+  </g>
+  <g transform="matrix(.866 -.5 .866 .5 42 176)">
+    <use href="#plate" x="-9" y="9" fill="#101e22" stroke="#889698"/>
+    <use href="#plate" x="-5" y="5" stroke="url(#metal)" stroke-width="9" fill="#23353a"/>
+    <use href="#plate" fill="#0a1319" stroke="#90a4a8" stroke-width="2"/>
+    <rect x="9" y="9" width="318" height="195" rx="23" fill="url(#glass)" stroke="#42555a"/>
+    <circle cx="300" cy="33" r="6" fill="#79fec9"/>
+    <g font-family="monospace" font-size="16" fill="#ebfff7">
+      <text x="30" y="40" font-weight="bold">Debian GNU/Linux</text>
+      <path d="M30 55h275" stroke="#496269"/>
+      <text x="30" y="85" fill="#78ffc8">$ systemctl is-active nginx</text>
+      <text x="30" y="111">active</text>
+      <text x="30" y="138" fill="#78ffc8">$ uname -m</text>
+      <text x="30" y="164">aarch64</text>
+      <text x="30" y="190" fill="#78ffc8">$ ▍</text>
+    </g>
+    <path d="M171 218h65" stroke="#9bb2b4" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>
