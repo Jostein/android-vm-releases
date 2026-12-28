@@ -115,12 +115,11 @@
           </details>
         </div>
         <div class="install" id="setup">
-          <h3>Install Android VM</h3>
-          <p>Choose a setup option for your device.</p>
+          <h3>Downloads</h3>
           <div class="platforms">
             <article data-platform="windows"><a href="https://github.com/Jostein/android-vm-releases/releases/latest">Windows ↗</a><p>Open the helper and choose Set up phone. Everything you need is included.</p></article>
-            <article data-platform="mac"><a href="#adb">macOS ↓</a><p>Manual setup</p></article>
-            <article data-platform="linux"><a href="#adb">Linux ↓</a><p>Manual setup</p></article>
+            <article data-platform="mac"><a href="https://github.com/Jostein/android-vm-releases/releases">macOS ↗</a><p>Guided setup coming soon</p></article>
+            <article data-platform="linux"><a href="https://github.com/Jostein/android-vm-releases/releases">Linux ↗</a><p>Guided setup coming soon</p></article>
             <article data-platform="android"><a href="https://github.com/Jostein/android-vm-releases/releases/latest">Android APK ↗</a><p>Initial setup requires a computer</p></article>
           </div>
         </div>
@@ -137,9 +136,6 @@
             const preferred = document.querySelector(`[data-platform="${platform}"]`)
             preferred.parentElement.prepend(preferred)
           }
-          document.querySelectorAll('a[href="#adb"]').forEach(link => {
-            link.addEventListener('click', () => { document.getElementById('adb').open = true })
-          })
         </script>
         <details class="setup-guide" id="adb">
           <summary>Advanced setup with ADB</summary>
