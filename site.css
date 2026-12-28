@@ -119,5 +119,5 @@ pre { overflow: auto; padding: 16px; color: #a3ffcf; background: #101d20; border
   .nav { gap: 8px 16px; flex-wrap: wrap; padding-block: 10px; }
 }
 
-.release-note { padding-block: 8px 12px; font-size: 14px; }
-.release-note strong { color: var(--accent); }
+.release-note { padding-block: 5px; font-size: 12px; text-align: center; }
+.release-note strong { color: inherit; }
