@@ -6,12 +6,27 @@
   <meta name="description" content="Turn a compatible Android phone into a Linux server. Run a full Linux VM without root. Host Docker containers, experiment with Kubernetes or build a NAS with a USB drive.">
   <meta name="color-scheme" content="light dark">
   <script>
+    const languageChoice = new URLSearchParams(location.search).get('lang')
+    let preferredLanguage = languageChoice === 'en' || languageChoice === 'nn' ? languageChoice : null
+    try {
+      if (preferredLanguage) localStorage.setItem('android-vm-language', preferredLanguage)
+      else preferredLanguage = localStorage.getItem('android-vm-language')
+    } catch {}
+    if (!preferredLanguage) {
+      const browserLanguage = navigator.languages?.[0] || navigator.language || ''
+      preferredLanguage = /^(nb|nn|no)(-|$)/i.test(browserLanguage) ? 'nn' : 'en'
+    }
+    if (preferredLanguage === 'nn') location.replace('nn.html' + location.hash)
+  </script>
+  <script>
     try {
       const saved = localStorage.getItem('android-vm-theme')
       if (saved === 'dark' || saved === 'light') document.documentElement.dataset.theme = saved
     } catch { /* Storage may be disabled or unavailable in local previews. */ }
   </script>
   <title>Android VM — A Linux virtual machine for Android</title>
+  <link rel="alternate" hreflang="en" href="./">
+  <link rel="alternate" hreflang="nn" href="nn.html">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="site.css">
 </head>
@@ -28,6 +43,10 @@
         <a href="#setup">Setup</a>
         <a class="nav-button" href="https://github.com/Jostein/android-vm-releases/releases/latest">Releases <span aria-hidden="true">↗</span></a>
       </nav>
+      <div class="locale" role="group" aria-label="Language">
+        <a href="./?lang=en" lang="en" hreflang="en" aria-current="page">English</a>
+        <a href="nn.html?lang=nn" lang="nn" hreflang="nn">Nynorsk</a>
+      </div>
       <div class="theme" role="group" aria-label="Color theme" hidden>
         <button type="button" value="system" title="Use system theme" aria-label="System theme"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 17v4m-4 0h8"/></svg></button>
         <button type="button" value="light" title="Light theme" aria-label="Light theme"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
