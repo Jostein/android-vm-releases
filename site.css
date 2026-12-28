@@ -106,3 +106,10 @@ pre { overflow: auto; padding: 16px; color: #a3ffcf; background: #101d20; border
   .actions { gap: 15px; }
   .hero-meta { gap: 6px 12px; }
 }
+
+.platform-heading { margin-top: 38px; }
+.platforms { margin-top: 16px; }
+.platforms article { display: flex; flex-direction: column; gap: 8px; }
+.platforms h4 { margin: 0; font-size: 18px; }
+.platforms a { align-self: flex-start; color: var(--accent); font-weight: 650; text-decoration: underline; }
+.platforms .platform-label { color: var(--accent); font: 650 12px/1.5 var(--mono); }

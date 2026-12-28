@@ -87,7 +87,7 @@
         <div>
           <p class="kicker">02 / CONTROL</p>
           <h2>Manage it from either screen.</h2>
-          <p class="intro">Use the built-in SSH terminal on the phone. From Windows, start or stop the VM, read console logs and forward ports with the desktop helper.</p>
+          <p class="intro">Use the built-in SSH terminal on the phone. Use a desktop helper to start or stop the VM, read console logs and forward ports.</p>
           <div class="detail"><span>01</span><div><h3>Background operation</h3><p>A foreground service keeps the VM running with the screen off, subject to Android battery settings.</p></div></div>
           <div class="detail"><span>02</span><div><h3>Control stays on the phone</h3><p>The phone stores your VM settings and guest disks. On compatible devices, you can also share the Downloads folder and a removable storage volume with Linux.</p></div></div>
         </div>
@@ -116,10 +116,38 @@
         </div>
         <div class="steps" id="setup">
           <article><span class="step-number">01</span><h3>Prepare your phone</h3><p>Enable Developer options and USB or wireless debugging. Allow about 4 GB of free storage for Debian.</p></article>
-          <article><span class="step-number">02</span><h3>Install and grant access</h3><p>On Windows, choose Set up phone in the helper. For manual setup on Windows, macOS or Linux, install the APK and run the ADB commands below.</p></article>
-          <article><span class="step-number">03</span><h3>Download and boot</h3><p>For manual setup, tap Install Debian 13, then Start VM. The Windows setup wizard handles both steps.</p></article>
+          <article><span class="step-number">02</span><h3>Install and grant access</h3><p>Choose a setup option for your computer or download the APK to your phone.</p></article>
+          <article><span class="step-number">03</span><h3>Download and boot</h3><p>Tap Install Debian 13, then Start VM. If you use guided setup, the helper handles both steps.</p></article>
         </div>
-        <details class="setup-guide">
+        <h3 class="platform-heading">Setup by platform</h3>
+        <div class="cards platforms">
+          <article data-platform="windows"><h4>Windows</h4><p>Download the desktop helper for x64 or ARM64 and choose <strong>Set up phone</strong>. Manual ADB setup is also available.</p><a href="https://github.com/Jostein/android-vm-releases/releases/latest">Windows downloads ↗</a></article>
+          <article data-platform="mac"><h4>macOS</h4><p>Install the APK using ADB. The macOS helper can also be built if you have access to the source.</p><a href="#adb">Manual ADB setup ↓</a></article>
+          <article data-platform="linux"><h4>Linux</h4><p>Install the APK using Android SDK Platform Tools, then grant the VM permissions over ADB.</p><a href="#adb">Manual ADB setup ↓</a></article>
+          <article data-platform="android"><h4>Android</h4><p>Download the APK to your phone. Use a computer for the initial ADB permission setup.</p><a href="https://github.com/Jostein/android-vm-releases/releases/latest">APK downloads ↗</a></article>
+        </div>
+        <script>
+          const platformHint = navigator.userAgentData?.platform || navigator.userAgent
+          const mobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent)
+            || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)
+          const platform = /Android/i.test(navigator.userAgent) ? 'android'
+            : mobile ? ''
+            : /Windows/i.test(platformHint) ? 'windows'
+            : /Mac/i.test(platformHint) ? 'mac'
+            : /Linux/i.test(platformHint) && !/CrOS/i.test(navigator.userAgent) ? 'linux' : ''
+          if (platform) {
+            const preferred = document.querySelector(`[data-platform="${platform}"]`)
+            preferred.parentElement.prepend(preferred)
+            const label = document.createElement('p')
+            label.className = 'platform-label'
+            label.textContent = 'For this device'
+            preferred.prepend(label)
+          }
+          document.querySelectorAll('a[href="#adb"]').forEach(link => {
+            link.addEventListener('click', () => { document.getElementById('adb').open = true })
+          })
+        </script>
+        <details class="setup-guide" id="adb">
           <summary>Manual setup with ADB</summary>
           <p>Install Android SDK Platform Tools on your computer. Connect the phone by USB, approve debugging and run these commands after installing the APK.</p>
           <pre><code>adb shell pm grant app.androidvm android.permission.MANAGE_VIRTUAL_MACHINE
@@ -128,7 +156,7 @@ adb shell am start -n app.androidvm/.MainActivity</code></pre>
           <p>Some Android builds refuse these grants. If that happens, the app cannot start its VM on that build.</p>
         </details>
         <a class="primary" href="https://github.com/Jostein/android-vm-releases/releases/latest">Browse stable downloads <span aria-hidden="true">↗</span></a>
-        <p class="note">GitHub offers the Android APK and Windows installers and portable ZIPs for x64 and ARM64. The macOS helper requires source access. Built-in Tailscale arrives in 0.7.</p>
+        <p class="note">Built-in Tailscale arrives in 0.7.</p>
         <p class="note"><strong>Before forwarding SSH</strong> · Sign in as <code>droid</code> with the initial password <code>droid</code>. Run <code>passwd</code> and update the saved login in the app. Keep the token API on a trusted LAN or private VPN. Never expose its HTTP port 8099 to the public internet.</p>
       </div>
     </section>
