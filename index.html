@@ -136,10 +136,6 @@
           if (platform) {
             const preferred = document.querySelector(`[data-platform="${platform}"]`)
             preferred.parentElement.prepend(preferred)
-            const label = document.createElement('p')
-            label.className = 'platform-label'
-            label.textContent = 'For this device'
-            preferred.prepend(label)
           }
           document.querySelectorAll('a[href="#adb"]').forEach(link => {
             link.addEventListener('click', () => { document.getElementById('adb').open = true })
