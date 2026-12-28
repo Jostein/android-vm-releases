@@ -116,11 +116,11 @@
         </div>
         <div class="install" id="setup">
           <h3>Install Android VM</h3>
-          <p>Enable USB debugging on your phone, then choose a setup option.</p>
+          <p>Choose a setup option for your device.</p>
           <div class="platforms">
-            <article data-platform="windows"><a href="https://github.com/Jostein/android-vm-releases/releases/latest">Windows ↗</a><p>Guided setup with ADB and the APK included</p></article>
-            <article data-platform="mac"><a href="#adb">macOS ↓</a><p>Set up with ADB</p></article>
-            <article data-platform="linux"><a href="#adb">Linux ↓</a><p>Set up with ADB</p></article>
+            <article data-platform="windows"><a href="https://github.com/Jostein/android-vm-releases/releases/latest">Windows ↗</a><p>Open the helper and choose Set up phone. Everything you need is included.</p></article>
+            <article data-platform="mac"><a href="#adb">macOS ↓</a><p>Manual setup</p></article>
+            <article data-platform="linux"><a href="#adb">Linux ↓</a><p>Manual setup</p></article>
             <article data-platform="android"><a href="https://github.com/Jostein/android-vm-releases/releases/latest">Android APK ↗</a><p>Initial setup requires a computer</p></article>
           </div>
         </div>
@@ -146,8 +146,8 @@
           })
         </script>
         <details class="setup-guide" id="adb">
-          <summary>Manual setup with ADB</summary>
-          <p>Download the <a href="https://github.com/Jostein/android-vm-releases/releases/latest">APK</a> and install it on your phone. For manual setup, install Android SDK Platform Tools on your computer if you need ADB. Connect by USB and approve debugging.</p>
+          <summary>Advanced setup with ADB</summary>
+          <p>Download the <a href="https://github.com/Jostein/android-vm-releases/releases/latest">APK</a> and install it on your phone. For manual setup, install Android SDK Platform Tools on your computer if you need ADB. Enable USB debugging on your phone, connect by USB and approve the prompt.</p>
           <pre><code>adb shell pm grant app.androidvm android.permission.MANAGE_VIRTUAL_MACHINE
 adb shell pm grant app.androidvm android.permission.USE_CUSTOM_VIRTUAL_MACHINE
 adb shell am start -n app.androidvm/.MainActivity</code></pre>
