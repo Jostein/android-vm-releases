@@ -13,8 +13,11 @@
       else preferredLanguage = localStorage.getItem('android-vm-language')
     } catch {}
     if (!preferredLanguage) {
-      const browserLanguage = navigator.languages?.[0] || navigator.language || ''
-      preferredLanguage = /^(nb|nn|no)(-|$)/i.test(browserLanguage) ? 'nn' : 'en'
+      const browserLanguages = navigator.languages?.length ? navigator.languages : [navigator.language]
+      const usesNorwegian = browserLanguages.some(language => /^(nb|nn|no)(-|$)/i.test(language))
+      const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone
+      const usesNorwegianTime = timeZone === 'Europe/Oslo'
+      preferredLanguage = usesNorwegian || usesNorwegianTime ? 'nn' : 'en'
     }
     if (preferredLanguage === 'nn') location.replace('nn.html' + location.hash)
   </script>
