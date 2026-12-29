@@ -152,8 +152,25 @@
               <p>Førstegongsoppsettet krev ei datamaskin</p>
             </article>
           </div>
+          <details class="linux-help packages" id="linux-packages">
+            <summary>Debian, Arch, Omarchy og Flatpak</summary>
+            <p>På Debian 13 kan du leggje til den signerte pakkekjelda vår for å få oppdateringar. Last ned <a href="https://jostein.github.io/android-vm-releases/apt/android-vm.sources" download>android-vm.sources</a> og køyr desse kommandoane i nedlastingsmappa.</p>
+            <p><code>sudo install -m 644 android-vm.sources /etc/apt/sources.list.d/</code><br><code>sudo apt update</code></p>
+            <p>Opne GNOME Software eller KDE Discover på nytt og søk etter «Android VM». Du kan òg installere med <code>sudo apt install android-vm-gtk</code> eller <code>sudo apt install android-vm-kde</code>.</p>
+            <p>Du kan laste ned ein enkeltpakke utan å leggje til ei pakkekjelde. Byt ut FIL med namnet utan filending.</p>
+            <table>
+              <tr><th scope="row">Debian 13 · GNOME</th><td><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-gtk_0.8.0-1_amd64.deb">x86-64</a></td><td><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-gtk_0.8.0-1_arm64.deb">ARM64</a></td></tr>
+              <tr><th scope="row">Debian 13 · KDE</th><td><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-kde_0.8.0-1_amd64.deb">x86-64</a></td><td><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-kde_0.8.0-1_arm64.deb">ARM64</a></td></tr>
+              <tr><th scope="row">Arch · Omarchy / GNOME</th><td><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-bin-0.8.0-1-x86_64.pkg.tar.zst">x86-64</a></td><td><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-bin-0.8.0-1-aarch64.pkg.tar.zst">ARM64</a></td></tr>
+              <tr><th scope="row">Arch · KDE</th><td><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-kde-bin-0.8.0-1-x86_64.pkg.tar.zst">x86-64</a></td><td><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-kde-bin-0.8.0-1-aarch64.pkg.tar.zst">ARM64</a></td></tr>
+              <tr><th scope="row">Flatpak · GTK</th><td><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-0.8.0-linux-x86_64.flatpak">x86-64</a></td><td><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-0.8.0-linux-aarch64.flatpak">ARM64</a></td></tr>
+            </table>
+            <p>Flatpak-utgåva brukar GTK og krev GNOME 50-køyremiljøet. For USB må du køyre <code>adb start-server</code> på maskina før du opnar appen. Last ned nye versjonar manuelt.</p>
+            <p>Debian 13 · <code>sudo apt install ./FIL.deb</code><br>Arch / Omarchy · <code>sudo pacman -U ./FIL.pkg.tar.zst</code></p>
+            <p>På Arch og Omarchy treng du <code>android-tools</code> for å setje opp telefonen og <code>avahi</code> for trådlaus oppdaging.</p>
+          </details>
           <details class="linux-help">
-            <summary>Installere på Linux</summary>
+            <summary>Linux-arkiv og systemfelt</summary>
             <p>Vel nedlastinga som passar til prosessoren i datamaskina. Pakk ut arkivet, opne ein terminal i den utpakka mappa og køyr <code>./install.sh</code>. Installer <code>adb</code> for å setje opp telefonen.</p>
             <p>På <strong>GNOME</strong> får du appen med GTK 4 og libadwaita. På <strong>Omarchy</strong> følgjer den same appen temaet du har valt. På <strong>KDE Plasma 6</strong> vel installasjonsprogrammet appen med Qt 6 og Kirigami.</p>
             <p>Vil du velje sjølv, køyr <code>./install.sh --gtk</code> eller <code>./install.sh --kde</code>. Begge brukar dei same innstillingane. Avslutt appen før du byter.</p>

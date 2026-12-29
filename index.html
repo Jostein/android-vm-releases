@@ -163,8 +163,25 @@
               <p>Initial setup requires a computer</p>
             </article>
           </div>
+          <details class="linux-help packages" id="linux-packages">
+            <summary>Debian, Arch, Omarchy and Flatpak</summary>
+            <p>On Debian 13, add our signed software source to receive updates. Download <a href="https://jostein.github.io/android-vm-releases/apt/android-vm.sources" download>android-vm.sources</a> and run these commands in your download folder.</p>
+            <p><code>sudo install -m 644 android-vm.sources /etc/apt/sources.list.d/</code><br><code>sudo apt update</code></p>
+            <p>Reopen GNOME Software or KDE Discover and search for “Android VM”. You can also run <code>sudo apt install android-vm-gtk</code> or <code>sudo apt install android-vm-kde</code>.</p>
+            <p>For a direct install without adding a software source, choose a package below. Replace FILE with its filename without the package extension.</p>
+            <table>
+              <tr><th scope="row">Debian 13 · GNOME</th><td><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-gtk_0.8.0-1_amd64.deb">x86-64</a></td><td><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-gtk_0.8.0-1_arm64.deb">ARM64</a></td></tr>
+              <tr><th scope="row">Debian 13 · KDE</th><td><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-kde_0.8.0-1_amd64.deb">x86-64</a></td><td><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-kde_0.8.0-1_arm64.deb">ARM64</a></td></tr>
+              <tr><th scope="row">Arch · Omarchy / GNOME</th><td><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-bin-0.8.0-1-x86_64.pkg.tar.zst">x86-64</a></td><td><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-bin-0.8.0-1-aarch64.pkg.tar.zst">ARM64</a></td></tr>
+              <tr><th scope="row">Arch · KDE</th><td><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-kde-bin-0.8.0-1-x86_64.pkg.tar.zst">x86-64</a></td><td><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-kde-bin-0.8.0-1-aarch64.pkg.tar.zst">ARM64</a></td></tr>
+              <tr><th scope="row">Flatpak · GTK</th><td><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-0.8.0-linux-x86_64.flatpak">x86-64</a></td><td><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-0.8.0-linux-aarch64.flatpak">ARM64</a></td></tr>
+            </table>
+            <p>The GTK Flatpak requires the GNOME 50 runtime. For USB, run <code>adb start-server</code> on the host before opening the app. Download updates manually.</p>
+            <p>Debian 13 · <code>sudo apt install ./FILE.deb</code><br>Arch / Omarchy · <code>sudo pacman -U ./FILE.pkg.tar.zst</code></p>
+            <p>On Arch and Omarchy, install <code>android-tools</code> for phone setup and <code>avahi</code> for wireless discovery.</p>
+          </details>
           <details class="linux-help">
-            <summary>Installing on Linux</summary>
+            <summary>Linux archives and tray controls</summary>
             <p>Choose the download for your computer’s processor. Extract the archive, open a terminal in the extracted folder and run <code>./install.sh</code>. Install <code>adb</code> to set up your phone.</p>
             <p>On <strong>GNOME</strong>, you get the GTK 4 and libadwaita app. On <strong>Omarchy</strong>, the same app follows your active theme. On <strong>KDE Plasma 6</strong>, the installer selects the Qt 6 and Kirigami app.</p>
             <p>To choose manually, run <code>./install.sh --gtk</code> or <code>./install.sh --kde</code>. Both share your settings. Quit the running app before switching.</p>

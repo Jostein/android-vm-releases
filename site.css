@@ -121,3 +121,7 @@ pre { overflow: auto; padding: 16px; color: #a3ffcf; background: #101d20; border
 @media (max-width: 520px) {
   .nav { gap: 8px 16px; flex-wrap: wrap; padding-block: 10px; }
 }
+
+.packages table { max-width: 38rem; }
+.packages th { width: 56%; }
+.packages code { overflow-wrap: anywhere; }
