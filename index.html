@@ -77,11 +77,11 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="dot"></span> ANDROID VM 80000 (0.8.0)</p>
+          <p class="eyebrow"><span class="dot"></span> ANDROID VM 80000 (0.8.0) · OUT NOW</p>
           <h1>A Linux virtual machine <em>for Android.</em></h1>
           <p class="lead">Run a full Linux system with its own kernel and disk, backed by the Android Virtualization Framework. Host containers, build a Kubernetes lab or expand storage beyond your phone’s built-in capacity through its USB-C port. How you use that storage in Linux is up to you.</p>
           <div class="actions">
-            <a class="primary" href="https://github.com/Jostein/android-vm-releases/releases/latest">Get Android VM <span aria-hidden="true">↗</span></a>
+            <a class="primary" href="#setup">Get Android VM <span aria-hidden="true">↓</span></a>
             <a class="secondary" href="#compatibility">Check compatibility <span aria-hidden="true">↓</span></a>
           </div>
           <div class="hero-meta"><span>Android 14+ with AVF</span><span>ARM64</span><span>No root required</span></div>
@@ -139,12 +139,29 @@
         </div>
         <div class="install" id="setup">
           <h3>Downloads</h3>
-          <p>Open the desktop helper and choose <strong>Set up phone</strong>. Android VM 80000 (0.8.0) ships together for Android, Windows, macOS and Linux.</p>
+          <p>Open the desktop helper and choose <strong>Set up phone</strong>.</p>
           <div class="platforms">
-            <article data-platform="windows"><a href="https://github.com/Jostein/android-vm-releases/releases/latest">Windows ↗</a></article>
-            <article data-platform="mac"><a href="https://github.com/Jostein/android-vm-releases/releases">macOS ↗</a></article>
-            <article data-platform="linux"><a href="https://github.com/Jostein/android-vm-releases/releases">Linux ↗</a></article>
-            <article data-platform="android"><a href="https://github.com/Jostein/android-vm-releases/releases/latest">Android APK ↗</a><p>Initial setup requires a computer</p></article>
+            <article data-platform="windows">
+              <h4>Windows</h4>
+              <p><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/AndroidVM-win-x64-Setup.exe">Installer · x64</a></p>
+              <p><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/AndroidVM-win-arm64-Setup.exe">Installer · ARM64</a></p>
+              <p><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/AndroidVM-0.8.0-win-x64-portable.zip">Portable ZIP · x64</a></p>
+              <p><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/AndroidVM-0.8.0-win-arm64-portable.zip">Portable ZIP · ARM64</a></p>
+            </article>
+            <article data-platform="mac">
+              <h4>macOS</h4>
+              <p><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/AndroidVM-macOS-arm64.zip">ZIP · Apple silicon</a></p>
+            </article>
+            <article data-platform="linux">
+              <h4>Linux</h4>
+              <p><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-0.8.0-linux-x86_64.tar.gz">tar.gz · x86-64</a></p>
+              <p><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-0.8.0-linux-aarch64.tar.gz">tar.gz · ARM64</a></p>
+            </article>
+            <article data-platform="android">
+              <h4>Android</h4>
+              <p><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/AndroidVM-0.8.0.apk">APK</a></p>
+              <p>Initial setup requires a computer</p>
+            </article>
           </div>
         </div>
         <script>
@@ -163,7 +180,7 @@
         </script>
         <details class="setup-guide" id="adb">
           <summary>Advanced setup with ADB</summary>
-          <p>Download the <a href="https://github.com/Jostein/android-vm-releases/releases/latest">APK</a> and install it on your phone. For manual setup, install Android SDK Platform Tools on your computer if you need ADB. Enable USB debugging on your phone, connect by USB and approve the prompt.</p>
+          <p>Download the <a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/AndroidVM-0.8.0.apk">APK</a> and install it on your phone. For manual setup, install Android SDK Platform Tools on your computer if you need ADB. Enable USB debugging on your phone, connect by USB and approve the prompt.</p>
           <pre><code>adb shell pm grant app.androidvm android.permission.MANAGE_VIRTUAL_MACHINE
 adb shell pm grant app.androidvm android.permission.USE_CUSTOM_VIRTUAL_MACHINE
 adb shell am start -n app.androidvm/.MainActivity</code></pre>

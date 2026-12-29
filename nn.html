@@ -66,11 +66,11 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="dot"></span> ANDROID VM 80000 (0.8.0)</p>
+          <p class="eyebrow"><span class="dot"></span> ANDROID VM 80000 (0.8.0) · UTE NO</p>
           <h1>Ein virtuell Linux-maskin <em>for Android.</em></h1>
           <p class="lead">Køyr eit komplett Linux-system med eigen kjerne og disk ved hjelp av Android Virtualization Framework. Køyr konteinarar, set opp eit Kubernetes-laboratorium eller utvid lagringsplassen med ein disk i USB-C-porten. Du vel sjølv korleis du vil bruke lagringsplassen i Linux.</p>
           <div class="actions">
-            <a class="primary" href="https://github.com/Jostein/android-vm-releases/releases/latest">Last ned Android VM <span aria-hidden="true">↗</span></a>
+            <a class="primary" href="#setup">Last ned Android VM <span aria-hidden="true">↓</span></a>
             <a class="secondary" href="#compatibility">Sjekk om telefonen er kompatibel <span aria-hidden="true">↓</span></a>
           </div>
           <div class="hero-meta"><span>Android 14+ med AVF</span><span>ARM64</span><span>Krev ikkje root</span></div>
@@ -128,12 +128,29 @@
         </div>
         <div class="install" id="setup">
           <h3>Nedlastingar</h3>
-          <p>Opne hjelpeappen på datamaskina og vel <strong>Set up phone</strong>. Android VM 80000 (0.8.0) kjem samtidig til Android, Windows, macOS og Linux.</p>
+          <p>Opne hjelpeappen på datamaskina og vel <strong>Set up phone</strong>.</p>
           <div class="platforms">
-            <article data-platform="windows"><a href="https://github.com/Jostein/android-vm-releases/releases/latest">Windows ↗</a></article>
-            <article data-platform="mac"><a href="https://github.com/Jostein/android-vm-releases/releases">macOS ↗</a></article>
-            <article data-platform="linux"><a href="https://github.com/Jostein/android-vm-releases/releases">Linux ↗</a></article>
-            <article data-platform="android"><a href="https://github.com/Jostein/android-vm-releases/releases/latest">Android APK ↗</a><p>Førstegongsoppsettet krev ei datamaskin</p></article>
+            <article data-platform="windows">
+              <h4>Windows</h4>
+              <p><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/AndroidVM-win-x64-Setup.exe">Installering · x64</a></p>
+              <p><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/AndroidVM-win-arm64-Setup.exe">Installering · ARM64</a></p>
+              <p><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/AndroidVM-0.8.0-win-x64-portable.zip">Portabel ZIP · x64</a></p>
+              <p><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/AndroidVM-0.8.0-win-arm64-portable.zip">Portabel ZIP · ARM64</a></p>
+            </article>
+            <article data-platform="mac">
+              <h4>macOS</h4>
+              <p><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/AndroidVM-macOS-arm64.zip">ZIP · Apple silicon</a></p>
+            </article>
+            <article data-platform="linux">
+              <h4>Linux</h4>
+              <p><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-0.8.0-linux-x86_64.tar.gz">tar.gz · x86-64</a></p>
+              <p><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-0.8.0-linux-aarch64.tar.gz">tar.gz · ARM64</a></p>
+            </article>
+            <article data-platform="android">
+              <h4>Android</h4>
+              <p><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/AndroidVM-0.8.0.apk">APK</a></p>
+              <p>Førstegongsoppsettet krev ei datamaskin</p>
+            </article>
           </div>
         </div>
         <script>
@@ -152,7 +169,7 @@
         </script>
         <details class="setup-guide" id="adb">
           <summary>Avansert oppsett med ADB</summary>
-          <p>Last ned <a href="https://github.com/Jostein/android-vm-releases/releases/latest">APK-fila</a> og installer henne på telefonen. For manuelt oppsett kan du installere Android SDK Platform Tools på datamaskina dersom du treng ADB. Slå på USB-feilsøking på telefonen, kople til med USB og godkjenn førespurnaden.</p>
+          <p>Last ned <a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/AndroidVM-0.8.0.apk">APK-fila</a> og installer henne på telefonen. For manuelt oppsett kan du installere Android SDK Platform Tools på datamaskina dersom du treng ADB. Slå på USB-feilsøking på telefonen, kople til med USB og godkjenn førespurnaden.</p>
           <pre><code>adb shell pm grant app.androidvm android.permission.MANAGE_VIRTUAL_MACHINE
 adb shell pm grant app.androidvm android.permission.USE_CUSTOM_VIRTUAL_MACHINE
 adb shell am start -n app.androidvm/.MainActivity</code></pre>

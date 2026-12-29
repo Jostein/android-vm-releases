@@ -121,3 +121,5 @@ pre { overflow: auto; padding: 16px; color: #a3ffcf; background: #101d20; border
 
 .release-note { padding-block: 5px; font-size: 12px; text-align: center; }
 .release-note strong { color: inherit; }
+.platforms h4 { margin: 0 0 6px; font-size: 16px; }
+.platforms p + p { margin-top: 3px; }
