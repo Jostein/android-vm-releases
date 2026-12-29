@@ -1,0 +1,40 @@
+Package: android-vm-gtk
+Version: 0.8.0-1
+Architecture: arm64
+Maintainer: Jostein Huglen <Jostein@users.noreply.github.com>
+Installed-Size: 17780
+Depends: libc6 (>= 2.39), libgcc-s1, hicolor-icon-theme, dbus-session-bus, libgtk-4-1 (>= 4.14), libadwaita-1-0 (>= 1.5), libglib2.0-0t64, libgdk-pixbuf-2.0-0, libcairo2, libpango-1.0-0
+Recommends: adb, avahi-utils, openssh-client, libgtk-4-bin
+Filename: pool/main/android-vm-gtk_0.8.0-1_arm64.deb
+Size: 10523180
+MD5sum: 74164ca5934fd96ffdb2da6d02381278
+SHA1: 124d59dc7d38fedbb0be815285482caba444ba08
+SHA256: 924f9a7db11c236ed478728933fa9e552ad3435caa2df85a3fc983526fedc3ac
+Section: utils
+Priority: optional
+Homepage: https://jostein.github.io/android-vm-releases/
+Description: Manage a Linux virtual machine on your Android phone (gtk)
+ This GTK 4 helper uses libadwaita on GNOME and follows the current theme on Omarchy.
+ The helper bundles the Android installer and supports guest controls,
+ port forwarding and console access. The VM runs on the phone.
+
+Package: android-vm-kde
+Version: 0.8.0-1
+Architecture: arm64
+Maintainer: Jostein Huglen <Jostein@users.noreply.github.com>
+Installed-Size: 17652
+Depends: libc6 (>= 2.39), libgcc-s1, hicolor-icon-theme, dbus-session-bus, libstdc++6, libqt6core6t64 (>= 6.8), libqt6widgets6, libqt6quick6, libqt6gui6, libqt6dbus6, libqt6qml6, qt6-qpa-plugins, qt6-svg-plugins, qt6-wayland, qml6-module-org-kde-kirigami, qml6-module-org-kde-desktop, qml6-module-qtqml-workerscript, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qml6-module-qtquick-dialogs, qml6-module-qtquick-nativestyle
+Recommends: adb, avahi-utils, openssh-client, plasma-integration, kde-style-breeze, kf6-breeze-icon-theme
+Filename: pool/main/android-vm-kde_0.8.0-1_arm64.deb
+Size: 10351816
+MD5sum: 74b38dcb135efbdd8a8038bc324478be
+SHA1: 66bf152795dc9603b79f26115e86a531b38c8b98
+SHA256: 095eb197e74fa600dc2a334538aa9e411fc3de41449bb68e70b80dc8f13b8c1a
+Section: utils
+Priority: optional
+Homepage: https://jostein.github.io/android-vm-releases/
+Description: Manage a Linux virtual machine on your Android phone (kde)
+ This Qt 6 helper uses Kirigami and follows your KDE Plasma desktop style.
+ The helper bundles the Android installer and supports guest controls,
+ port forwarding and console access. The VM runs on the phone.
+

@@ -1,0 +1,130 @@
+---
+File: DEP-11
+Origin: androidvm
+Version: '1.0'
+---
+Type: desktop-application
+ID: app.androidvm.Helper.KDE
+Package: android-vm-kde
+ProjectLicense: MIT
+Name:
+  C: Android VM (KDE)
+Summary:
+  C: Manage a Linux virtual machine on your Android phone
+Description:
+  C: >-
+    <p>Connect to Android VM on a compatible Android phone to start and stop its Linux guest, check its status and read its
+    console.</p>
+
+    <p>This Qt 6 helper uses Kirigami and follows your KDE Plasma desktop style. The helper includes the Android installer
+    for guided setup over ADB. Your phone stores the virtual machine and its disks.</p>
+
+    <p>Use the tray menu to open the dashboard or control the guest. Without a tray, use the desktop launcher.</p>
+Developer:
+  id: io.github.jostein
+  name:
+    C: Jostein Huglen
+Categories:
+- Utility
+Keywords:
+  C:
+  - Android
+  - VM
+  - Pixel
+Url:
+  homepage: https://jostein.github.io/android-vm-releases/
+  help: https://jostein.github.io/android-vm-releases/#setup
+Icon:
+  cached:
+  - name: app.androidvm.Helper.KDE.png
+    width: 64
+    height: 64
+  - name: app.androidvm.Helper.KDE.png
+    width: 64
+    height: 64
+    scale: 2
+  - name: app.androidvm.Helper.KDE.png
+    width: 128
+    height: 128
+  - name: app.androidvm.Helper.KDE.png
+    width: 128
+    height: 128
+    scale: 2
+  stock: android-vm-kde
+Launchable:
+  desktop-id:
+  - app.androidvm.Helper.KDE.desktop
+Provides:
+  binaries:
+  - android-vm-kde
+Releases:
+- version: 0.8.0
+  type: stable
+  unix-timestamp: 1798502400
+  url:
+    details: https://github.com/Jostein/android-vm-releases/releases/tag/v0.8.0
+ContentRating:
+  oars-1.1: {}
+---
+Type: desktop-application
+ID: app.androidvm.Helper
+Package: android-vm-gtk
+ProjectLicense: MIT
+Name:
+  C: Android VM
+Summary:
+  C: Manage a Linux virtual machine on your Android phone
+Description:
+  C: >-
+    <p>Connect to Android VM on a compatible Android phone to start and stop its Linux guest, check its status and read its
+    console.</p>
+
+    <p>This GTK 4 helper uses libadwaita on GNOME and follows the current theme on Omarchy. The helper includes the Android
+    installer for guided setup over ADB. Your phone stores the virtual machine and its disks.</p>
+
+    <p>Use the tray menu to open the dashboard or control the guest. Without a tray, use the desktop launcher.</p>
+Developer:
+  id: io.github.jostein
+  name:
+    C: Jostein Huglen
+Categories:
+- Utility
+Keywords:
+  C:
+  - Android
+  - VM
+  - Pixel
+Url:
+  homepage: https://jostein.github.io/android-vm-releases/
+  help: https://jostein.github.io/android-vm-releases/#setup
+Icon:
+  cached:
+  - name: app.androidvm.Helper.png
+    width: 64
+    height: 64
+  - name: app.androidvm.Helper.png
+    width: 64
+    height: 64
+    scale: 2
+  - name: app.androidvm.Helper.png
+    width: 128
+    height: 128
+  - name: app.androidvm.Helper.png
+    width: 128
+    height: 128
+    scale: 2
+  stock: android-vm
+Launchable:
+  desktop-id:
+  - app.androidvm.Helper.desktop
+Provides:
+  binaries:
+  - android-vm
+Releases:
+- version: 0.8.0
+  type: stable
+  unix-timestamp: 1798502400
+  url:
+    details: https://github.com/Jostein/android-vm-releases/releases/tag/v0.8.0
+ContentRating:
+  oars-1.1: {}

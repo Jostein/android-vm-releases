@@ -1,0 +1,76 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Architectures: amd64 arm64
+Codename: trixie
+Components: main
+Date: Tue, 29 Dec 2026 18:38:18 +0000
+Label: Android VM
+Origin: Android VM
+Suite: trixie
+MD5Sum:
+ 0d742d33e18d7490fec558581a290f69             2373 main/binary-amd64/Packages
+ c91d3623a8241862403620afd22f4ea0             1025 main/binary-amd64/Packages.gz
+ 6e866825b79c1a7b47cd0db23ebb37bb             2373 main/binary-arm64/Packages
+ 890fff715a96263b4ce326d7d09798d9             1020 main/binary-arm64/Packages.gz
+ e6e516c548f22f464f0d3df564b28b69             3179 main/dep11/Components-amd64.yml
+ e747dc02e0977140b37f54de1ee1fbec              863 main/dep11/Components-amd64.yml.gz
+ e6e516c548f22f464f0d3df564b28b69             3179 main/dep11/Components-arm64.yml
+ e747dc02e0977140b37f54de1ee1fbec              863 main/dep11/Components-arm64.yml.gz
+ ef5a1a6fcb25f32fce0b81134e93f9ab            13123 main/dep11/icons-128x128.tar.gz
+ 6715597194fc9cf12deaf96d3aef0f60            78072 main/dep11/icons-128x128@2.tar.gz
+ 089496f5dc1cd28adcd41d86f2b02789             4828 main/dep11/icons-64x64.tar.gz
+ a227b917789382b2b019c18b4ad6c5dc            14317 main/dep11/icons-64x64@2.tar.gz
+SHA1:
+ 8e4af30cb94bbd3533f049a6084693e2a89dfa04             2373 main/binary-amd64/Packages
+ 4fccb86900ddf6f5c02be81e9441858a92082f5a             1025 main/binary-amd64/Packages.gz
+ dac9d261ce63560ac9faedca0b19d78772cb64fd             2373 main/binary-arm64/Packages
+ dbd098129f5bf3d1673088e565c38e316a899dbf             1020 main/binary-arm64/Packages.gz
+ 6b5db0252b7c6d9095d3520049191a74d269f2a1             3179 main/dep11/Components-amd64.yml
+ 104c95367e7572cb1ba50d6570d0c14f58bb980f              863 main/dep11/Components-amd64.yml.gz
+ 6b5db0252b7c6d9095d3520049191a74d269f2a1             3179 main/dep11/Components-arm64.yml
+ 104c95367e7572cb1ba50d6570d0c14f58bb980f              863 main/dep11/Components-arm64.yml.gz
+ 2aa89dfa14c9152b56b1149a7d61dc12a68daec2            13123 main/dep11/icons-128x128.tar.gz
+ ec289265f5d02bdc264285f4f19136b315c79cc2            78072 main/dep11/icons-128x128@2.tar.gz
+ df317feb627cf9d459c6374d8f6f452c917f22f4             4828 main/dep11/icons-64x64.tar.gz
+ 1dc1b228b8a8750945b4edf0241c48489b319a92            14317 main/dep11/icons-64x64@2.tar.gz
+SHA256:
+ 2ecbf447d196c687a1cd68b785c6b28e4a32670a98cd0485c3e09ffc13ab9dbb             2373 main/binary-amd64/Packages
+ 5fbc3b64cb20fa6ead1ad4db95f6d2e0009451e7ba3b55362bfb2fcea76e9982             1025 main/binary-amd64/Packages.gz
+ fff58ebc32ae4c698b4dd434b96255ba42fe7d26572d052357720e4371dbcc2b             2373 main/binary-arm64/Packages
+ 29207914fcf79e713ae188c914f24b1b56d0c924043bda38e266af18aab5ce9a             1020 main/binary-arm64/Packages.gz
+ 7da530389bc8008b01c3491d87d78c7630184d71b2c9168d3300ce7b8e91be5c             3179 main/dep11/Components-amd64.yml
+ f80545209534fc7c831b041b2318efc6132ebc877ada59f7917e936f3bd755ac              863 main/dep11/Components-amd64.yml.gz
+ 7da530389bc8008b01c3491d87d78c7630184d71b2c9168d3300ce7b8e91be5c             3179 main/dep11/Components-arm64.yml
+ f80545209534fc7c831b041b2318efc6132ebc877ada59f7917e936f3bd755ac              863 main/dep11/Components-arm64.yml.gz
+ b6c302898932b8f8ea60191dfa405a795dbae7a153334fac02cdaaf1fa590e26            13123 main/dep11/icons-128x128.tar.gz
+ 748bac603d78076878348a1a15d8b5d34c8dc512ba51939112d2a54e567ca82f            78072 main/dep11/icons-128x128@2.tar.gz
+ 0177fe6614c195c13fb20a9e80a6a82edb1f244006fa22caff2dfe428a08c0eb             4828 main/dep11/icons-64x64.tar.gz
+ fc9ce4c07da73d85c263fd4415a719c77c1ddd22fb9f662e5fbbc39794cc3719            14317 main/dep11/icons-64x64@2.tar.gz
+SHA512:
+ 2805a01598ed61b480c0c08b7480c54da59182cec8620eb90b1fe4b1debac3195fb7ddd00caa91630a9b1ee7074527c76bc81be8cd4d23155518afabe2892ad7             2373 main/binary-amd64/Packages
+ f8b77510878f25df7e37a01f433e0d98fd3affbb084c5421d8879c813346a73c3213b7011f740cf7047c7731b49362721ea13615563016a801216b6835ecda9c             1025 main/binary-amd64/Packages.gz
+ 9f57cbc57af558461abf69349a54d21318af9c23a01dec3384ae59c22a96284d309fcd993472372da1fd7b066238a31eb03816ef4b20612f3db1783da1398bf8             2373 main/binary-arm64/Packages
+ fafdc8758243b612f1eb26521cc2a3e735be7599d1d889cfb8f43a7edbe0b7dd5d7f29ceb9498338438c31b8940515f5bffe89ca767a1234dfa411f8b197f038             1020 main/binary-arm64/Packages.gz
+ 170ed6b245da15eb6f9fbd3d76900521929dbf2b86ab2967466e7d7c32049b3c3c3dd89292730134e4cef8622beb1d81ddd630129715d28f46754c5f90b33926             3179 main/dep11/Components-amd64.yml
+ 7a69a2b9d869ef903d07d96ad683f14a4b3c0fb1e3b6845d701488e1ab8c91ee1299e01f699f2ea5dd01df5de343c36de433bb6450fc7584fad62545297aea2a              863 main/dep11/Components-amd64.yml.gz
+ 170ed6b245da15eb6f9fbd3d76900521929dbf2b86ab2967466e7d7c32049b3c3c3dd89292730134e4cef8622beb1d81ddd630129715d28f46754c5f90b33926             3179 main/dep11/Components-arm64.yml
+ 7a69a2b9d869ef903d07d96ad683f14a4b3c0fb1e3b6845d701488e1ab8c91ee1299e01f699f2ea5dd01df5de343c36de433bb6450fc7584fad62545297aea2a              863 main/dep11/Components-arm64.yml.gz
+ 152072330a8412b5e85c3fdeaa71cd07409538c7e854b84f29aa59d01c12a272a7458fd8c83edd8a3648cbb03642affeb5469deb550a75bb734f031995234f0e            13123 main/dep11/icons-128x128.tar.gz
+ 82c529930c1a5e946c6cdc2348b1a6c00589b3ee40f1e59735fcd4b605ae412e84ca50c54002384a1fe3476f553ed8001f1bf01e16515750821b402ff712ed04            78072 main/dep11/icons-128x128@2.tar.gz
+ 3163d40a63e118e88e37480dff18cbf0f6154d29631982b064e482212546d6c0ef5f1e8f50edad5a3e5b061c66a2850222ad3aed9cc9ae125063889e43b684af             4828 main/dep11/icons-64x64.tar.gz
+ 74cfd9fa99ec04e7fbc8d189267598f2ef0e21b98ed704dafe64dd7775af734e37ac9cb635bb704258f7f3920a3f989d8b86dbe00fb82364fa74c8bf53ab4bfb            14317 main/dep11/icons-64x64@2.tar.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQHPBAEBCAA5FiEEadbCALzONW8IyO5qeaG/uHajkyMFAms0QCwbFIAAAAAABAAO
+bWFudTIsMi41KzEuMTIsMCwzAAoJEHmhv7h2o5Mji5oL+wcE/yKpKiWTIPemqCtd
+6q+xLUXVsx+/svDwrKyFzzwm6Ua3EJfXCsIBBoL1HC6SJ2ksxk9qnjSBWHDElmUC
+9T7HAKT6UbNAylGq8WMU5G/EXJbxD5kWUdF0XFYNAOfAaoIMEqmJ6u/2PTGKpyVK
+hFh+02AfC8VzvtwoK21O1k6CEki7dXbOt3XyZwqZb8wKIPGwSYC2AltRHEK2ciR8
+543HxjfA8Wnd5hkVpLvYnzs3aaFViNX0u2e+K86rVJXhuL2DCYFhTuN+IWB6AAYA
+daYfOh5ukF0WjTja7THFb/JIV5lYm9q0AR/nhHv3k3LzSCfe0urkvoVfxLUBOoXO
+V2heuTIpeMPxZtQ1iB0yn7Nw2SWYT8TwVhbEQFSntTvdPdWpVdGE1Hi33dmOsYLg
+N6E9ASApF07TDIXR8fua0iYk8zSvGIt360MJis29oCnhSIfbts4bVm2euELK3BJb
+YJe5TSjK8y7kXhuAz9wdY+X/Zm3Z5JLRmOxu6afBJUJd3A==
+=alYt
+-----END PGP SIGNATURE-----
