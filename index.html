@@ -34,7 +34,6 @@
   <link rel="stylesheet" href="site.css">
 </head>
 <body id="top">
-  <p class="release-note wrap"><strong>Android VM 6000</strong> is in active development and is scheduled for release in January 2027.</p>
   <header class="top">
     <div class="wrap nav">
       <a class="brand" href="#top" aria-label="Android VM home">
@@ -138,7 +137,7 @@
           </details>
         </div>
         <div class="install" id="setup">
-          <h3>Downloads</h3>
+          <h3>Download Android VM 0.8.0</h3>
           <p>Open the desktop helper and choose <strong>Set up phone</strong>.</p>
           <div class="platforms">
             <article data-platform="windows">
@@ -154,8 +153,9 @@
             </article>
             <article data-platform="linux">
               <h4>Linux</h4>
-              <p><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-0.8.0-linux-x86_64.tar.gz">tar.gz · x86-64</a></p>
-              <p><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-0.8.0-linux-aarch64.tar.gz">tar.gz · ARM64</a></p>
+              <p><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-0.8.0-desktops-linux-x86_64.tar.gz">tar.gz · x86-64</a></p>
+              <p><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-0.8.0-desktops-linux-aarch64.tar.gz">tar.gz · ARM64</a></p>
+              <p class="note">GNOME · KDE Plasma · Omarchy</p>
             </article>
             <article data-platform="android">
               <h4>Android</h4>
@@ -163,6 +163,12 @@
               <p>Initial setup requires a computer</p>
             </article>
           </div>
+          <details class="linux-help">
+            <summary>Installing on Linux</summary>
+            <p>Choose the download for your computer’s processor. Extract the archive, open a terminal in the extracted folder and run <code>./install.sh</code>. Install <code>adb</code> to set up your phone.</p>
+            <p>On <strong>GNOME</strong>, you get the GTK 4 and libadwaita app. On <strong>Omarchy</strong>, the same app follows your active theme. On <strong>KDE Plasma 6</strong>, the installer selects the Qt 6 and Kirigami app.</p>
+            <p>To choose manually, run <code>./install.sh --gtk</code> or <code>./install.sh --kde</code>. Both share your settings. Quit the running app before switching.</p>
+          </details>
         </div>
         <script>
           const platformHint = navigator.userAgentData?.platform || navigator.userAgent

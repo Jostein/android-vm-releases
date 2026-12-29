@@ -23,7 +23,6 @@
   <link rel="stylesheet" href="site.css">
 </head>
 <body id="top">
-  <p class="release-note wrap"><strong>Android VM 6000</strong> er under aktiv utvikling og skal etter planen lanserast i januar 2027.</p>
   <header class="top">
     <div class="wrap nav">
       <a class="brand" href="#top" aria-label="Android VM framside">
@@ -127,7 +126,7 @@
           </details>
         </div>
         <div class="install" id="setup">
-          <h3>Nedlastingar</h3>
+          <h3>Last ned Android VM 0.8.0</h3>
           <p>Opne hjelpeappen på datamaskina og vel <strong>Set up phone</strong>.</p>
           <div class="platforms">
             <article data-platform="windows">
@@ -143,8 +142,9 @@
             </article>
             <article data-platform="linux">
               <h4>Linux</h4>
-              <p><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-0.8.0-linux-x86_64.tar.gz">tar.gz · x86-64</a></p>
-              <p><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-0.8.0-linux-aarch64.tar.gz">tar.gz · ARM64</a></p>
+              <p><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-0.8.0-desktops-linux-x86_64.tar.gz">tar.gz · x86-64</a></p>
+              <p><a href="https://github.com/Jostein/android-vm-releases/releases/download/v0.8.0/android-vm-0.8.0-desktops-linux-aarch64.tar.gz">tar.gz · ARM64</a></p>
+              <p class="note">GNOME · KDE Plasma · Omarchy</p>
             </article>
             <article data-platform="android">
               <h4>Android</h4>
@@ -152,6 +152,12 @@
               <p>Førstegongsoppsettet krev ei datamaskin</p>
             </article>
           </div>
+          <details class="linux-help">
+            <summary>Installere på Linux</summary>
+            <p>Vel nedlastinga som passar til prosessoren i datamaskina. Pakk ut arkivet, opne ein terminal i den utpakka mappa og køyr <code>./install.sh</code>. Installer <code>adb</code> for å setje opp telefonen.</p>
+            <p>På <strong>GNOME</strong> får du appen med GTK 4 og libadwaita. På <strong>Omarchy</strong> følgjer den same appen temaet du har valt. På <strong>KDE Plasma 6</strong> vel installasjonsprogrammet appen med Qt 6 og Kirigami.</p>
+            <p>Vil du velje sjølv, køyr <code>./install.sh --gtk</code> eller <code>./install.sh --kde</code>. Begge brukar dei same innstillingane. Avslutt appen før du byter.</p>
+          </details>
         </div>
         <script>
           const platformHint = navigator.userAgentData?.platform || navigator.userAgent
